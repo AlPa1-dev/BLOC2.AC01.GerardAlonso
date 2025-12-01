@@ -22,21 +22,21 @@ public class Program
             saveInput = temperatureInput;
             temperatureInput = (temperatureInput * 1.8f) + 32f;
             RoundedInput = (float)Math.Round(temperatureInput, 2);
-            Console.WriteLine(CelToFahr,saveInput,temperatureInput);
+            Console.WriteLine(CelToFahr,saveInput,RoundedInput);
         }
         else if (choosenOption == 2)
         {
             saveInput = temperatureInput;
             temperatureInput = (temperatureInput - 32f) * 0.5556f;
             RoundedInput = (float)Math.Round(temperatureInput, 2);
-            Console.WriteLine(FahrToCel, saveInput, temperatureInput);
+            Console.WriteLine(FahrToCel, saveInput, RoundedInput);
         }
         else
         {
             saveInput = temperatureInput;
             temperatureInput = temperatureInput + 273.15f;
             RoundedInput = (float)Math.Round(temperatureInput, 2);
-            Console.WriteLine(CelToKel, saveInput, temperatureInput);
+            Console.WriteLine(CelToKel, saveInput, RoundedInput);
         }
 
     }
